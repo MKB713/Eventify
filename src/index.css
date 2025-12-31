@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+/* Un petit effet de dégradé sur le fond pour le style pro */
+#root {
+    min-height: 100vh;
+    background: radial-gradient(at top left, #f9fafb, #f3f4f6);
+}
+body {
+    background-color: #f9fafb;
+    margin: 0;
+    font-family: 'Inter', system-ui, sans-serif;
+}
